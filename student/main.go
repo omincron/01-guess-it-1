@@ -15,11 +15,11 @@ func main() {
 		fmt.Fscan(os.Stdin, &num) // Read an integer from stdin
 		arr = append(arr, num)    // Append the number to the slice
 
-		// Calculate the lower and upper bound of the range based on the median
-		low, up := Range(arr)
+		// Calculate the minimum and maximmum bound of the range based on the median
+		min, max := Range(arr)
 
-		// Print the lower and upper bound
-		fmt.Println(low, up)
+		// Print the min and max bound
+		fmt.Println(min, max)
 	}
 }
 
@@ -47,7 +47,7 @@ func CalculateMedian(numbers []int) int {
 // and upper bound (median + 45) of the range.
 func Range(arr []int) (int, int) {
 	median := CalculateMedian(arr) // Get the median of the current array
-	low := median - 45    // Calculate lower bound
-	up := median + 45     // Calculate upper bound
-	return low, up        // Return both values
+	min := median - 45    // Calculate minimum bound
+	max := median + 45     // Calculate maximmum bound
+	return min, max        // Return both values
 }
