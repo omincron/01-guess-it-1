@@ -6,12 +6,18 @@ import (
 	"sort"
 )
 
+const (
+	inputNumbers = 12500
+	medianOffset = 45
+)
+
+
 func main() {
 	var num int    // Variable to store the input number
 	arr := []int{} // Initializing an empty slice to store numbers
 
 	// Loop to read 12,500 numbers from standard input
-	for i := 0; i < 12500; i++ {
+	for i := 0; i < inputNumbers; i++ {
 		fmt.Fscan(os.Stdin, &num) // Read an integer from stdin
 		arr = append(arr, num)    // Append the number to the slice
 
@@ -47,7 +53,7 @@ func CalculateMedian(numbers []int) int {
 // and upper bound (median + 45) of the range.
 func Range(arr []int) (int, int) {
 	median := CalculateMedian(arr) // Get the median of the current array
-	min := median - 45    // Calculate minimum bound
-	max := median + 45     // Calculate maximmum bound
+	min := median - medianOffset    // Calculate minimum bound
+	max := median + medianOffset     // Calculate maximmum bound
 	return min, max        // Return both values
 }
