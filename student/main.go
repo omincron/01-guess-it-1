@@ -38,7 +38,7 @@ func CalculateMedian(numbers []int) int {
 		// Median is the average of the two middle elements
 		mid1 := numbers[(n/2)-1]
 		mid2 := numbers[n/2]
-		median = mid1+mid2 / 2
+		median = (mid1+mid2) / 2
 	}
 	return median
 }
