@@ -10,7 +10,9 @@ This program determines a range for the next number based on the given input. Th
 
 Before running the test, check if script.sh has executable permissions:
 
+```
 chmod +x script.sh
+```
 
 🚀 2. Running the Tests
 
@@ -26,14 +28,15 @@ Ensure that Docker Desktop is installed and running.
 
 Run the following command in the root directory to install dependencies and start the webpage on port 3000:
 
+```
 docker compose up --build
+```
 
 🌐 3. Running the Tests in Browser
 
 Open your browser and navigate to:
 🔗 http://localhost:3000
 
-Open DevTools/Console.
 
 Click any Test Data button to begin testing.
 
